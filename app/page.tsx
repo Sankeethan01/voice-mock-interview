@@ -70,11 +70,11 @@ export default function HomePage() {
       {/* Nav */}
       <nav className="fixed top-0 w-full z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <span className="text-lg font-semibold tracking-tight">
-            <span className="gradient-text">SkillChat </span>AI
+          <span className="text-xl sm:text-2xl font-semibold tracking-tight">
+            SkillChat AI
           </span>
           <Link href="/interview">
-            <Button size="sm" className="cursor-pointer">
+            <Button size="lg" className="cursor-pointer">
               Start Interview
               <HugeiconsIcon icon={ArrowRight02Icon} className="ml-1 size-4" />
             </Button>
@@ -109,7 +109,10 @@ export default function HomePage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/interview">
-              <Button size="lg" className="text-base px-8 cursor-pointer glow">
+              <Button
+                size="lg"
+                className="text-base px-8 py-6 cursor-pointer glow"
+              >
                 Start Interview
                 <HugeiconsIcon
                   icon={ArrowRight02Icon}
@@ -208,11 +211,29 @@ export default function HomePage() {
             and start talking.
           </p>
           <Link href="/interview">
-            <Button size="lg" className="text-base px-10 cursor-pointer glow">
+            <Button
+              size="lg"
+              className="text-base px-10 py-6 cursor-pointer glow"
+            >
               Start Your Mock Interview
               <HugeiconsIcon icon={ArrowRight02Icon} className="ml-2 size-5" />
             </Button>
           </Link>
+        </div>
+      </section>
+
+      {/* Privacy Policy */}
+      <section className="py-12 px-6 border-t border-border/50">
+        <div className="max-w-2xl mx-auto text-center">
+          <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-3">
+            Privacy Policy
+          </h3>
+          <p className="text-xs text-muted-foreground leading-relaxed">
+            Your privacy matters. This application does not collect, store, or
+            share any personal data, user information, or voice recordings. All
+            interview sessions are processed in real-time and are not saved. No
+            cookies, analytics, or tracking of any kind are used.
+          </p>
         </div>
       </section>
 

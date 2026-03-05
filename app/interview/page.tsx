@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { InterviewOrb } from "@/components/interview-orb";
 import { Transcript, type TranscriptMessage } from "@/components/transcript";
-import { FeedbackDisplay } from "@/components/feedback-display";
 import Link from "next/link";
 import {
   Mic01Icon,
@@ -16,6 +15,7 @@ import {
   ArrowRight02Icon,
 } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
+import { EndScreen } from "@/components/end-screen";
 
 type InterviewState = "lobby" | "connecting" | "active" | "ended";
 
@@ -99,8 +99,8 @@ export default function InterviewPage() {
   // --- Ended State ---
   if (state === "ended") {
     return (
-      <div className="min-h-screen flex items-center justify-center p-6">
-        <FeedbackDisplay messages={messages} />
+      <div className="min-h-screen py-12 px-6">
+        <EndScreen messages={messages} />
       </div>
     );
   }
